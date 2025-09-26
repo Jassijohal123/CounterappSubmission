@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A0E7E5"
+    tools:context=".RandomActivity">
+
+<TextView
+    android:id="@+id/tvMessage"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Here is a random number between 0 and X"
+    android:textSize="18sp"
+    android:textColor="#800080"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="64dp"/>
+
+<TextView
+    android:id="@+id/tvRandom"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="0"
+    android:textSize="64sp"
+    android:textColor="#FFFFFF"
+    app:layout_constraintTop_toBottomOf="@id/tvMessage"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="32dp"/>
+
+<Button
+    android:id="@+id/btnPrevious"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="PREVIOUS"
+    android:textColor="#FFFFFF"
+    android:backgroundTint="#800080"
+    app:layout_constraintTop_toBottomOf="@id/tvRandom"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_marginTop="48dp"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
